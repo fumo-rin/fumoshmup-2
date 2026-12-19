@@ -52,8 +52,8 @@ namespace FumoQuake
                     float elapsed = Time.time - chir.startTime;
                     float in01 = (elapsed / 2f).Clamp(0f, 1f);
                     float t01 = (elapsed / chir.duration.Max(0.001f)).Clamp(0f, 1f).MapTo01(1f, 0f);
-                    chiruUI.color = ColorHelper.White.Opacity(255).SineAB(ColorHelper.PastelBlue, 3f);
-                    chiruBarFill.color = ColorHelper.PastelBlue
+                    chiruUI.color = ColorHelper.White.Opacity(255).SineAB(ColorHelper.Raw.PastelBlue, 3f);
+                    chiruBarFill.color = ColorHelper.Raw.PastelBlue
                         .SineAB(new ColorHelper.Rainbow(5.NextPrime(3).AsFloat(0.1f), 0f),
                         5.NextPrime(1).AsFloat(0.1f));
 

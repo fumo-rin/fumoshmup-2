@@ -9,7 +9,7 @@ namespace FumoQuake
         [SerializeField] List<ScenePairSO> levelCollection = new();
         [SerializeField] List<ScenePairSO> editorCollection = new();
         [SerializeField] QuakeLevelSelector template;
-        public Color LabelColor => ColorHelper.PastelRed.Opacity(50);
+        public Color LabelColor => ColorHelper.Raw.PastelRed.Opacity(50);
 
         private void Awake()
         {
@@ -22,7 +22,7 @@ namespace FumoQuake
             {
                 QuakeLevelSelector.settings s = new()
                 {
-                    color = ColorHelper.PastelYellow
+                    color = ColorHelper.Raw.PastelYellow
                 };
                 Instantiate(template, parent).SetLevel(item, s);
             }

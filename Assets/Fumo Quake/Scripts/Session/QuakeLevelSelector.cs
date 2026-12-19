@@ -9,7 +9,7 @@ namespace FumoQuake
     {
         [SerializeField] QuakeSession session;
         [SerializeField] TMP_Text levelName;
-        public Color LabelColor => ColorHelper.PastelBlue.Opacity(50);
+        public Color LabelColor => ColorHelper.Raw.PastelBlue.Opacity(50);
         protected override string LeaderboardKey => session.LeaderboardKey;
         protected override void StartGamePayload()
         {
@@ -31,7 +31,7 @@ namespace FumoQuake
             }
             settings s = settings ?? new()
             {
-                color = ColorHelper.White
+                color = ColorHelper.Raw.White
             };
             session.LevelSequence = new()
             {

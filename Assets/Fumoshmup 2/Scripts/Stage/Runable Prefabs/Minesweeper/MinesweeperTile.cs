@@ -57,24 +57,24 @@ namespace FumoShmup2
             switch (state)
             {
                 case State.None:
-                    _tileSprite.color = ColorHelper.Gray7;
+                    _tileSprite.color = ColorHelper.Gray.Gray7;
                     break;
                 case State.Cleared:
                     int NearbyBombs = this.NearbyBombs;
                     _text.color = MinesweeperExtensions.MinesweeperDigitColor(NearbyBombs);
                     _text.text = NearbyBombs.ToString();
-                    _tileSprite.color = ColorHelper.Gray4;
+                    _tileSprite.color = ColorHelper.Gray.Gray4;
                     if (!MinesweeperStagePrefab.GameLost)
                         PointItemRunner.SpawnPointItem(transform.position);
                     break;
                 case State.CorrectFlag:
-                    _tileSprite.color = ColorHelper.PastelYellow;
+                    _tileSprite.color = ColorHelper.Raw.PastelYellow;
                     break;
                 case State.FalseFlag:
-                    _tileSprite.color = ColorHelper.PastelYellow;
+                    _tileSprite.color = ColorHelper.Raw.PastelYellow;
                     break;
                 case State.BombBrick:
-                    _tileSprite.color = ColorHelper.Gray7;
+                    _tileSprite.color = ColorHelper.Gray.Gray7;
                     break;
                 case State.BombTriggered:
                     GeneralManager.FunnyExplosion(new() { is3d = false, position = transform.position, playSound = true, scale = 3f });
@@ -82,13 +82,13 @@ namespace FumoShmup2
                     {
                         p.SendHit(new(transform.position, new(null, 1f, 1f)), out _);
                     }
-                    _tileSprite.color = ColorHelper.PastelRed;
+                    _tileSprite.color = ColorHelper.Raw.PastelRed;
                     break;
                 case State.BombVisible:
-                    _tileSprite.color = ColorHelper.DeepRed;
+                    _tileSprite.color = ColorHelper.Raw.DeepRed;
                     break;
                 case State.Brick:
-                    _tileSprite.color = ColorHelper.Gray7;
+                    _tileSprite.color = ColorHelper.Gray.Gray7;
                     break;
                 default:
                     break;

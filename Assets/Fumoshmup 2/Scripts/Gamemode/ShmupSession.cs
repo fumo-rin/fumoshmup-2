@@ -172,7 +172,7 @@ namespace FumoShmup2
         public string SessionName => cachedSessionName;
         [SerializeField] private string cachedSessionName = "Game Name";
         public string SessionDifficulty = "Ultra";
-        public Color32 DifficultyColor = ColorHelper.PastelCyan;
+        public Color32 DifficultyColor = ColorHelper.Raw.PastelCyan;
         public static bool SkipDialogue => ShmupPracticeMode.SkipDialogue;
         public class shmupPlayerResources
         {

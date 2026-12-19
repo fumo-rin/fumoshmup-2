@@ -91,7 +91,7 @@ namespace FumoShmup2
                     string text = e.HealthString;
                     if (damageTaken.WindowTotal >= 1f)
                     {
-                        text += $" -{damageTaken.EMA_PerSecond.Clamp(1f, 9999f).ToString("F0")}/s".Color(ColorHelper.PastelOrange);
+                        text += $" -{damageTaken.EMA_PerSecond.Clamp(1f, 9999f).ToString("F0")}/s".Color(ColorHelper.Raw.PastelOrange);
                     }
                     BossHealthText.text = text;
                 }

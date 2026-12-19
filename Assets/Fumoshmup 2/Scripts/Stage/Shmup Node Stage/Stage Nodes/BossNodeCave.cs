@@ -39,8 +39,8 @@ namespace FumoShmup2
             toSpawn = EF_ListDropdown(Helper_BuildFieldRect(rect, ref index), "Enemy", listOfEnemies, toSpawn, enemy => enemy != null ? enemy.name : "(Missing)");
             if (selected)
             {
-                start = EF_ShmupSpace(start, ColorHelper.PastelGreen, "Start");
-                end = EF_ShmupSpace(end, ColorHelper.PastelRed, "End");
+                start = EF_ShmupSpace(start, ColorHelper.Raw.PastelGreen, "Start");
+                end = EF_ShmupSpace(end, ColorHelper.Raw.PastelRed, "End");
             }
             bossStartDialogue = EF_ObjectField(Helper_BuildFieldRect(rect, ref index), "Dialogue Start", bossStartDialogue);
             bossKillDialogue = EF_ObjectField(Helper_BuildFieldRect(rect, ref index), "Dialogue End", bossKillDialogue);

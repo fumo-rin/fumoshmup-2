@@ -116,10 +116,10 @@ namespace FumoShmup2
             foreach (var item in entries)
             {
                 SequenceEntry entry = entries[iteration];
-                EF_ShmupSpace(entry.a, ColorHelper.PastelGreen, "");
-                EF_ShmupSpace(entry.b, ColorHelper.PastelCyan, iteration.ToString());
-                EF_ShmupSpace(entry.c, ColorHelper.PastelRed, "");
-                EF_ShmupSpace(entry.sequencePostDelayVec2, ColorHelper.PastelPurple, "");
+                EF_ShmupSpace(entry.a, ColorHelper.Raw.PastelGreen, "");
+                EF_ShmupSpace(entry.b, ColorHelper.Raw.PastelCyan, iteration.ToString());
+                EF_ShmupSpace(entry.c, ColorHelper.Raw.PastelRed, "");
+                EF_ShmupSpace(entry.sequencePostDelayVec2, ColorHelper.Raw.PastelPurple, "");
                 iteration++;
             }
 #endif
@@ -143,11 +143,11 @@ namespace FumoShmup2
             if (selected && entries.Count > 0)
             {
                 SequenceEntry entry = entries[EditIndex % entries.Count];
-                entry.a = EF_ShmupSpace(entry.a, ColorHelper.PastelGreen, nameof(entry.a) + $" {entry.a.ToString("F2")}");
-                entry.b = EF_ShmupSpace(entry.b, ColorHelper.PastelCyan, nameof(entry.b) + $" {entry.b.ToString("F2")}");
-                entry.c = EF_ShmupSpace(entry.c, ColorHelper.PastelRed, nameof(entry.c) + $" {entry.c.ToString("F2")}");
+                entry.a = EF_ShmupSpace(entry.a, ColorHelper.Raw.PastelGreen, nameof(entry.a) + $" {entry.a.ToString("F2")}");
+                entry.b = EF_ShmupSpace(entry.b, ColorHelper.Raw.PastelCyan, nameof(entry.b) + $" {entry.b.ToString("F2")}");
+                entry.c = EF_ShmupSpace(entry.c, ColorHelper.Raw.PastelRed, nameof(entry.c) + $" {entry.c.ToString("F2")}");
 
-                entry.sequencePostDelayVec2 = EF_ShmupSpace(entry.sequencePostDelayVec2, ColorHelper.PastelPurple, entry.SequencePostDelay.ToString("F2") + $" post delay");
+                entry.sequencePostDelayVec2 = EF_ShmupSpace(entry.sequencePostDelayVec2, ColorHelper.Raw.PastelPurple, entry.SequencePostDelay.ToString("F2") + $" post delay");
                 entries[EditIndex % entries.Count] = entry;
             }
             else if (editSequence && entries.Count > 0)

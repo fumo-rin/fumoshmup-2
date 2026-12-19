@@ -16134,7 +16134,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2283196532174081588, guid: fba7a3cbdfba6cb4992e030ad216d8f1, type: 3}
       propertyPath: m_fontSize
-      value: 18
+      value: 11.7
       objectReference: {fileID: 0}
     - target: {fileID: 3029727541005150454, guid: fba7a3cbdfba6cb4992e030ad216d8f1, type: 3}
       propertyPath: m_AnchorMax.x

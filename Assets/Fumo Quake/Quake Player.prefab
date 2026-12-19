@@ -235,7 +235,6 @@ MonoBehaviour:
       Friction: 6
       StopSpeed: 2.5
       AirAcceleration: 2
-      AirWishSpeed: 8
       MaxOverspeed: 12
   rb: {fileID: 3215627415013197841}
   cameraPivot: {fileID: 8548529468576564111}

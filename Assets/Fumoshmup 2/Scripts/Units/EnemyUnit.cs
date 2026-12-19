@@ -1186,7 +1186,7 @@ namespace FumoShmup2
             ValidatePhaseLoops();
         }
 
-        public override bool WhenProjectileHit(rinCore.Bullet.Projectile.HitPacket packet, out float processedDealtDamage)
+        protected override bool WhenProjectileHit(rinCore.Bullet.Projectile.HitPacket packet, out float processedDealtDamage)
         {
             IHit.HitPacket p = new()
             {

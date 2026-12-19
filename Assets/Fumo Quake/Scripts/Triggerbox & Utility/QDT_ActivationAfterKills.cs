@@ -7,7 +7,7 @@ namespace FumoQuake
 {
     public class QDT_ActivationAfterKills : MonoBehaviour, IQuakeDeathTrigger, IHierarchyComponentColor
     {
-        public Color LabelColor => ColorHelper.PastelOrange.Opacity(50);
+        public Color LabelColor => ColorHelper.Raw.PastelOrange.Opacity(50);
         [SerializeField] List<Transform> activationNests = new();
         [SerializeField] List<QuakeEnemy> killRequirement = new();
         [SerializeField] string activationMessage;

@@ -803,7 +803,7 @@ namespace FumoShmup2
 
                 if (!node.IsEnabled)
                 {
-                    GUI.backgroundColor = ColorHelper.Gray3;
+                    GUI.backgroundColor = ColorHelper.Gray.Gray3;
                 }
                 else if (isActive)
                 {
@@ -820,7 +820,7 @@ namespace FumoShmup2
                     ((node is IStageNodeRunable linkable && linkable.IsLinkable) ||
                      node is EnemyModifierNode))
                 {
-                    GUI.color = ColorHelper.PastelYellow;
+                    GUI.color = ColorHelper.Raw.PastelYellow;
                     extraText += "(Linkable) ";
                 }
 

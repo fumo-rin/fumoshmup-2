@@ -50,7 +50,7 @@ namespace FumoShmup2
         [SerializeField] ParticleSystem lootParticle;
         List<LootBatch> activeBatches = new();
         private bool coroutineRunning = false;
-        public static Color32 CurrentParticleColor => instance.lootParticle != null ? instance.lootParticle.GetInitialColor32() : ColorHelper.PastelYellow;
+        public static Color32 CurrentParticleColor => instance.lootParticle != null ? instance.lootParticle.GetInitialColor32() : ColorHelper.Raw.PastelYellow;
         public static float CurrentParticleSize => instance.lootParticle != null ? instance.lootParticle.GetInitialStartSize() : 0.35f;
         private class LootParticleData
         {

@@ -5,7 +5,7 @@ namespace FumoQuake
 {
     public class QT_PickupHealth : QT_Base, IHierarchyComponentColor
     {
-        public Color LabelColor => ColorHelper.PastelBlue.Opacity(50);
+        public Color LabelColor => ColorHelper.Raw.PastelBlue.Opacity(50);
 
         protected override void WhenAwake()
         {

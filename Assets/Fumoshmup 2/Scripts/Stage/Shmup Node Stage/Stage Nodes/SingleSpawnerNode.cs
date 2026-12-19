@@ -115,20 +115,20 @@ namespace FumoShmup2
             if (selected && collapsedEditable)
             {
                 RecordUndo("Modify Node Value");
-                start = EF_ShmupSpace(start, ColorHelper.PastelGreen, nameof(start));
+                start = EF_ShmupSpace(start, ColorHelper.Raw.PastelGreen, nameof(start));
                 RecordUndo("Modify Node Value");
-                target = EF_ShmupSpace(target, ColorHelper.PastelCyan, nameof(target));
+                target = EF_ShmupSpace(target, ColorHelper.Raw.PastelCyan, nameof(target));
                 RecordUndo("Modify Node Value");
-                exit = EF_ShmupSpace(exit, ColorHelper.PastelRed, nameof(exit));
+                exit = EF_ShmupSpace(exit, ColorHelper.Raw.PastelRed, nameof(exit));
             }
             if (selected && !collapsedEditable)
             {
                 RecordUndo("Modify Node Value");
-                EF_ShmupSpace(start, ColorHelper.PastelGreen, nameof(start));
+                EF_ShmupSpace(start, ColorHelper.Raw.PastelGreen, nameof(start));
                 RecordUndo("Modify Node Value");
-                EF_ShmupSpace(target, ColorHelper.PastelCyan, nameof(target));
+                EF_ShmupSpace(target, ColorHelper.Raw.PastelCyan, nameof(target));
                 RecordUndo("Modify Node Value");
-                EF_ShmupSpace(exit, ColorHelper.PastelRed, nameof(exit));
+                EF_ShmupSpace(exit, ColorHelper.Raw.PastelRed, nameof(exit));
             }
 #endif
         }
@@ -181,11 +181,11 @@ namespace FumoShmup2
             if (selected)
             {
                 RecordUndo("Modify Node Value");
-                start = EF_ShmupSpace(start, ColorHelper.PastelGreen, nameof(start));
+                start = EF_ShmupSpace(start, ColorHelper.Raw.PastelGreen, nameof(start));
                 RecordUndo("Modify Node Value");
-                target = EF_ShmupSpace(target, ColorHelper.PastelCyan, nameof(target));
+                target = EF_ShmupSpace(target, ColorHelper.Raw.PastelCyan, nameof(target));
                 RecordUndo("Modify Node Value");
-                exit = EF_ShmupSpace(exit, ColorHelper.PastelRed, nameof(exit));
+                exit = EF_ShmupSpace(exit, ColorHelper.Raw.PastelRed, nameof(exit));
             }
 #endif
         }

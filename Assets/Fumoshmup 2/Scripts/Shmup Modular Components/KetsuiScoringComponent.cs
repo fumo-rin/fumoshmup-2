@@ -142,7 +142,7 @@ namespace FumoShmup2
                 else
                 {
                     string number = visibleHit.Floor().ToInt().Clamp(1, 100000).ToString();
-                    hitText.text = (GreenHit) ? number.Color(ColorHelper.PastelGreen) : (visibleHit >= 1f && RedHit) ? number.Color(ColorHelper.RedHealthBackground) : number;
+                    hitText.text = (GreenHit) ? number.Color(ColorHelper.Raw.PastelGreen) : (visibleHit >= 1f && RedHit) ? number.Color(ColorHelper.Raw.RedHealthBackground) : number;
                 }
 
                 if (stall)

@@ -42,9 +42,9 @@ namespace FumoShmup2
             if (selected)
             {
                 RecordUndo("Modify Node Value");
-                start = EF_ShmupSpace(start, ColorHelper.PastelGreen, nameof(start));
+                start = EF_ShmupSpace(start, ColorHelper.Raw.PastelGreen, nameof(start));
                 RecordUndo("Modify Node Value");
-                end = EF_ShmupSpace(end, ColorHelper.PastelGreen, nameof(end));
+                end = EF_ShmupSpace(end, ColorHelper.Raw.PastelGreen, nameof(end));
             }
 #endif
         }

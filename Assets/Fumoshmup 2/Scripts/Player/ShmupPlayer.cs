@@ -198,7 +198,7 @@ public partial class ShmupPlayer : IHit
         }
     }
 
-    public override bool WhenProjectileHit(rinCore.Bullet.Projectile.HitPacket packet, out float processedDealtDamage)
+    protected override bool WhenProjectileHit(rinCore.Bullet.Projectile.HitPacket packet, out float processedDealtDamage)
     {
         SendHit(new IHit.HitPacket()
         {

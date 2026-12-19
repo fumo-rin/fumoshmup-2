@@ -156,7 +156,7 @@ namespace FumoQuake
                     if (other != null)
                     {
 #if UNITY_EDITOR
-                        Debug.DrawLine(r.origin, hit.point, ColorHelper.PastelCyan, 0.5f);
+                        Debug.DrawLine(r.origin, hit.point, ColorHelper.Raw.PastelCyan, 0.5f);
 #endif
                         other.Action_LockTarget(target, 5f);
                         anyAlerted = true;
@@ -164,7 +164,7 @@ namespace FumoQuake
                     else
                     {
 #if UNITY_EDITOR
-                        Debug.DrawLine(r.origin, hit.point, ColorHelper.Gray1, 0.5f);
+                        Debug.DrawLine(r.origin, hit.point, ColorHelper.Gray.Gray1, 0.5f);
 #endif
                     }
                 }
@@ -188,7 +188,7 @@ namespace FumoQuake
             {
                 other = hit.collider.GetComponentInParent<T>();
 #if UNITY_EDITOR
-                Debug.DrawLine(r.origin, hit.point, other != null ? ColorHelper.PastelGreen : ColorHelper.PastelRed, 0.5f);
+                Debug.DrawLine(r.origin, hit.point, other != null ? ColorHelper.Raw.PastelGreen : ColorHelper.Raw.PastelRed, 0.5f);
 #endif
                 return other != null;
             }

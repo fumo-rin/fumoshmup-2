@@ -6,7 +6,7 @@ namespace FumoQuake
     public class QT_PickupAmmo : QT_Base, IHierarchyComponentColor
     {
         [SerializeField] QuakeWeaponItem unlock;
-        public Color LabelColor => ColorHelper.PastelBlue.Opacity(50);
+        public Color LabelColor => ColorHelper.Raw.PastelBlue.Opacity(50);
         protected override void WhenAwake()
         {
 
