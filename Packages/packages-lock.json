@@ -35,6 +35,12 @@
       "source": "local",
       "dependencies": {}
     },
+    "com.jam.graphics": {
+      "version": "file:E:/JamGraphics",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {}
+    },
     "com.unity.2d.animation": {
       "version": "13.0.5",
       "depth": 1,

@@ -766,6 +766,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c802fafc92a6c4f4eac6cb8fd9177f3e, type: 2}
   - {fileID: 11400000, guid: c415e28447b01e7438d5e9579e21458e, type: 2}
   - {fileID: 11400000, guid: 5b683cfd27e64c2458b5353c8cbc0dd1, type: 2}
+  - {fileID: 11400000, guid: 552b4ed9a38a425489933b117d04eae8, type: 2}
   editorCollection:
   - {fileID: 11400000, guid: be1b1abb415a68542b0bf0c24183a2f8, type: 2}
   - {fileID: 11400000, guid: aed432e44f8c2af40989a02b96fc1c55, type: 2}
@@ -934,7 +935,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: rinCore::rinCore.FumoMenuSceneButton
   sceneToLoad: {fileID: 11400000, guid: 1d5053d31d0cd634b986de274eb561ef, type: 2}
-  EndSession: 0
+  Deprecated_EndSession_GS1: 0
+  Mode: 1
 --- !u!1 &1601311300
 GameObject:
   m_ObjectHideFlags: 0

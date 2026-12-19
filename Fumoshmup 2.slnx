@@ -192,5 +192,6 @@
   <Project Path="Unity.Netcode.PackageChecker.Editor.csproj" />
   <Project Path="TaskList.csproj" />
   <Project Path="CaravanJam.csproj" />
+  <Project Path="RinJam.csproj" />
   <Project Path="MushihimesamaLike.csproj" />
 </Solution>
